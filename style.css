@@ -1,0 +1,169 @@
+html {
+  height: 100%;
+  background: 50% 50% no-repeat
+    url('data:image/svg+xml,<svg viewBox="-20 -5 60 40" width="140" xmlns="http://www.w3.org/2000/svg" opacity="0.2"><path d="M1 8l11-7 11 7v8l-11 7-11-7zm0 0l11 8 11-8m0 8L12 8 1 16M12 1v7m0 8v7" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="2"/><text x="-12" y="32" font-size="5" font-family="monospace" fill="currentColor">Built on CodePen</text></svg>');
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #fff5f8;
+  color: #493743;
+}
+
+header {
+  background: #f3a6c8;
+  text-align: center;
+  padding: 35px 15px;
+  color: white;
+}
+
+header h1 {
+  font-size: 38px;
+  margin-bottom: 10px;
+}
+
+nav {
+  background: #fff;
+  padding: 18px;
+  text-align: center;
+  position: sticky;
+  top: 0;
+}
+
+nav a {
+  color: #b64d82;
+  text-decoration: none;
+  margin: 0 15px;
+  font-weight: bold;
+}
+
+.hero {
+  text-align: center;
+  padding: 85px 20px;
+  background: linear-gradient(135deg, #ffd6e7, #f9b9d3);
+}
+
+.hero h2 {
+  font-size: 35px;
+  margin-bottom: 15px;
+}
+
+.hero p {
+  margin-bottom: 25px;
+}
+
+.button {
+  display: inline-block;
+  background: #c65c91;
+  color: white;
+  padding: 13px 25px;
+  border-radius: 25px;
+  text-decoration: none;
+}
+
+section {
+  padding: 55px 20px;
+  text-align: center;
+}
+
+section h2 {
+  margin-bottom: 30px;
+  color: #b64d82;
+}
+
+.gallery {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 25px;
+}
+
+.cat {
+  background: white;
+  width: 280px;
+  padding: 15px;
+  border-radius: 20px;
+  box-shadow: 0 5px 15px #e9b9ce;
+  transition: 0.3s;
+}
+
+.cat:hover {
+  transform: translateY(-8px);
+}
+
+.cat img {
+  width: 100%;
+  height: 210px;
+  object-fit: cover;
+  border-radius: 15px;
+}
+
+.cat h3 {
+  margin: 15px;
+  color: #c65c91;
+}
+
+.cat p {
+  margin-bottom: 12px;
+}
+
+.facts {
+  background: #ffe1ed;
+}
+
+.facts p {
+  margin: 18px;
+  font-size: 18px;
+}
+
+.fun {
+  background: white;
+}
+
+button {
+  background: #c65c91;
+  color: white;
+  border: none;
+  padding: 15px 25px;
+  border-radius: 25px;
+  font-size: 16px;
+  cursor: pointer;
+  margin-top: 20px;
+}
+
+button:hover {
+  background: #a83f75;
+}
+
+#message {
+  font-size: 19px;
+}
+
+footer {
+  background: #e995ba;
+  color: white;
+  text-align: center;
+  padding: 25px;
+}
+
+@media (max-width: 600px) {
+  header h1 {
+    font-size: 27px;
+  }
+
+  nav a {
+    margin: 0 7px;
+    font-size: 14px;
+  }
+
+  .hero h2 {
+    font-size: 26px;
+  }
+}
