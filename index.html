@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="./style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pen</title>
+  </head>
+  <body>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
+
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Світ милих котиків 🐱</title>
+</head>
+<body>
+
+<header>
+  <h1>🐾 Світ милих котиків</h1>
+  <p>Ласкаво просимо у чарівний світ пухнастиків!</p>
+</header>
+
+<nav>
+  <a href="#home">Головна</a>
+  <a href="#cats">Наші котики</a>
+  <a href="#facts">Цікаві факти</a>
+</nav>
+
+<section class="hero" id="home">
+  <h2>Коти роблять світ кращим ❤️</h2>
+  <p>Вони милі, веселі, грайливі та завжди дарують гарний настрій!</p>
+  <a class="button" href="#cats">Подивитися котиків</a>
+</section>
+
+<section id="cats">
+  <h2>Наші пухнасті друзі 🐈</h2>
+  <div class="gallery">
+
+    <div class="cat">
+      <img src="https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?w=600" alt="Рудий котик">
+      <h3>Мурчик</h3>
+      <p>Любить спати та їсти смаколики.</p>
+    </div>
+
+    <div class="cat">
+      <img src="https://images.unsplash.com/photo-1573865526739-10659fec78a5?w=600" alt="Милий котик">
+      <h3>Пушок</h3>
+      <p>Дуже грайливий і веселий котик.</p>
+    </div>
+
+    <div class="cat">
+      <img src="https://images.unsplash.com/photo-1495360010541-f48722b34f7d?w=600" alt="Кіт">
+      <h3>Сніжок</h3>
+      <p>Любить увагу та ніжність.</p>
+    </div>
+
+  </div>
+</section>
+
+<section id="facts" class="facts">
+  <h2>😻 Цікаві факти про котів</h2>
+  <p>🐾 Коти можуть спати приблизно 12–16 годин на добу.</p>
+  <p>🐾 Кожен котик має унікальний малюнок носика.</p>
+  <p>🐾 Коти чудово чують високі звуки.</p>
+  <p>🐾 Вони використовують муркотіння для спілкування.</p>
+</section>
+
+<section class="fun">
+  <h2>Натисни на кнопку!</h2>
+  <p id="message">Хочеш отримати котяче побажання?</p>
+  <button onclick="catMessage()">Отримати побажання 🐱</button>
+</section>
+
+<footer>
+  <p>🐾 Створено з любов'ю до котиків © 2026</p>
+</footer>
+
+<script>
+function catMessage() {
+  const messages = [
+    "Бажаю тобі чудового дня! 😻",
+    "Нехай у житті буде більше пухнастиків! 🐾",
+    "Ти сьогодні молодець! ❤️",
+    "Мур-мур! Гарного настрою! 🐈"
+  ];
+  document.getElementById("message").textContent =
+    messages[Math.floor(Math.random() * messages.length)];
+}
+</script>
+
+</body>
+</html>
